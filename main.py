@@ -14,3 +14,9 @@ if(__name__ == "__main__"):
     #plot_pressure_waves(bottom_transducer, left="complex") # Wellen Ausbreitung
     #plot_transducers() # alle Transducer
     plot_interference() # Interferenz alle
+    #plot_pressure_waves()
+    #plot_pressure_change()
+    #print((1j * 1j).real)
+    #plot_plane()
+    #plot
+    #plot_pressure_over_time(bottom_transducer, point=np.array([0,0,0]), type="complex")

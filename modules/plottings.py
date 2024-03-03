@@ -1,3 +1,5 @@
+import csv
+
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
@@ -129,6 +131,8 @@ def plot_interference(transducers=transducers, phase=0, phase_shift=0, left="com
 
         plot(data1, data2)
     else:
+        #print(np.amax(data1.data))
+        #print(np.amin(data1.data))
         plot(data1)
 
 
