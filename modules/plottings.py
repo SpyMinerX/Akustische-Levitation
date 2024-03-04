@@ -38,7 +38,7 @@ base_transducer = Transducer(np.array([0, 0, 0]), np.array([0, 0, 1]), 0)
 def setup_levitator(rings=4, height=modules.params.HEIGHT, transducer_offset=modules.params.TRANSDUCER_OFFSET, frequency=modules.params.BASE_FREQ, transducer_radius=modules.params.TRANSDUCER_RADIUS):
     print(sys.version)
 
-    modules.params.height = height
+    modules.params.HEIGHT = height
     modules.params.TRANSDUCER_OFFSET = transducer_offset
     modules.params.BASE_FREQ = frequency
     modules.params.TRANSDUCER_RADIUS = transducer_radius
@@ -48,17 +48,21 @@ def plot(*plots):
     plt.rcParams["axes.grid"] = False
 
     if len(plots) == 1:
-        fig=plt.figure(figsize=(4,2.8))
+        fig=plt.figure()
 
     for index, plot in enumerate(plots):
+        x_extent = 4  # Half of the x-axis length
+        extent = [-x_extent, x_extent, 0 - 1, (params.HEIGHT * 100) +1]
         plt.subplot(1,len(plots),index+1)
-        plt.imshow(plot.data, vmin=plot.vmin, vmax=plot.vmax, cmap=plot.cmap, origin='lower')
+        plt.imshow(plot.data, vmin=plot.vmin, vmax=plot.vmax, cmap=plot.cmap, origin='lower', extent=extent)
+
         plt.title(plot.desc)
         plt.xlabel(plot.xlabel)
         plt.ylabel(plot.ylabel)
-        plt.colorbar(shrink=.43)
+        plt.colorbar(shrink=.43, )
 
-    plt.tight_layout();
+
+    plt.tight_layout()
     plt.show()
 
 

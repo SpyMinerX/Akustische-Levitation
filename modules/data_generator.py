@@ -24,7 +24,7 @@ def get_interference(x, z, transducers, phase=0, phase_shift=0, type='complex'):
     bottom_wave = get_pressure_wave(x, z, transducers[0], phase, type=type)
     top_wave = get_pressure_wave(x, z, transducers[1], phase, type=type)
 
-    return bottom_wave + top_wave
+    return (bottom_wave + top_wave)
 
 
 def get_pressure_change(x, z, transducers, phase_shift=0, type="complex"):
