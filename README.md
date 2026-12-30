@@ -91,12 +91,6 @@ The still places are more than half a wavelength (4.3 mm) apart, because most wa
 - `levitation/plots.py`: the drawings
 - `tests/`: checks against facts that can be worked out by hand, run them with `pip install pytest` and `python -m pytest`
 
-## Source
-
-The device follows [TinyLev](https://doi.org/10.1063/1.4989995) by Asier Marzo, Adrian Barnes and Bruce W. Drinkwater
-(*Review of Scientific Instruments* 88, 085105, 2017). The arrangement in rings of 6, 12 and 18 transducers comes from
-there. The simulation in this repository is my own. It is a tidied-up version of the program from the competition.
-
 ## Licence
 
 [MIT](LICENSE). You may use, change and share everything here if you keep the licence text.
