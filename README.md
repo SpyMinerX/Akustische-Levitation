@@ -112,6 +112,4 @@ Alle Wandler zielen auf die Mitte und sind gleich weit von ihr entfernt. Die obe
 untere, deshalb heben sich die Wellen in der Mitte jederzeit auf. Darüber und darunter folgen weitere ruhige Stellen im
 Abstand von 4,9 mm. Auf dem Foto hängen die Kügelchen etwa 5 mm auseinander.
 
-Das Gerät folgt dem Aufbau von [TinyLev](https://doi.org/10.1063/1.4989995), die Simulation ist von mir. Sie ist eine
-aufgeräumte Fassung des Programms aus dem Wettbewerb. Du darfst alles unter der [MIT-Lizenz](LICENSE) nutzen, ändern und
-weitergeben.
+Du darfst alles unter der [MIT-Lizenz](LICENSE) nutzen, ändern undweitergeben.
